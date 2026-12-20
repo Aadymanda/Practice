@@ -16,3 +16,4 @@ AI
 Automation 
 jango
 meta
+django
