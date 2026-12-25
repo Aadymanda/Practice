@@ -17,3 +17,5 @@ Automation
 jango
 meta
 django
+astra
+
