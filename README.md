@@ -18,4 +18,5 @@ jango
 meta
 django
 astra
+jango
 
